@@ -1,0 +1,6 @@
+{
+  "name": "TripNest AI",
+  "description": "Your Journey. Your Budget. Your Experiences. Intelligent worldwide travel planning with AI itineraries, discovery, dynamic budgeting, virtual savings wallet, employee leave planning, and group trips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
